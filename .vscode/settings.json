@@ -1,0 +1,16 @@
+{
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "files.trimTrailingWhitespace": true,
+  "typescript.format.semicolons": "insert",
+  "typescript.preferences.quoteStyle": "double",
+  "eslint.validate": [
+    "typescript",
+    "vue"
+  ],
+  "eslint.format.enable": true,
+  "eslint.useFlatConfig": true
+}
+

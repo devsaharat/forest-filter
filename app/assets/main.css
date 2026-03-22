@@ -1,0 +1,42 @@
+/* ── Forest Filter – Global Styles ── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  font-family: 'Nunito', sans-serif;
+  color: #4A3728;
+  background: #FDF6EC;
+}
+
+:root {
+  --cafe-cream: #FDF6EC;
+  --cafe-wood: #8B6F4E;
+  --cafe-wood-light: #C4A882;
+  --cafe-wood-dark: #5C4A32;
+  --cafe-green-dark: #2D5A27;
+  --cafe-green: #4A7A3A;
+  --cafe-green-light: #A8C686;
+  --cafe-gold: #E8B86D;
+  --cafe-text: #4A3728;
+  --cafe-text-light: #8A7A68;
+}
+
+.v-application {
+  font-family: 'Nunito', sans-serif !important;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--cafe-wood-light); border-radius: 3px; }
